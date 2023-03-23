@@ -1,4 +1,4 @@
-
+关键技术&代码总结
 词向量&语言模型
 one-hot
 tf-idf
@@ -62,3 +62,5 @@ https://zhuanlan.zhihu.com/p/54743941
 https://zhuanlan.zhihu.com/p/49271699
 https://zhuanlan.zhihu.com/p/254821426
 https://zhuanlan.zhihu.com/p/597586623
+
+
