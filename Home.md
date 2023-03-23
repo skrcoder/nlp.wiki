@@ -1,11 +1,11 @@
-关键技术&代码总结
-词向量&语言模型
-one-hot
-tf-idf
-word2vector
+
+# 词向量&语言模型
+## one-hot
+## tf-idf
+## word2vector
 cbow&skip-gram
 
-fasttext
+fastt## ext
 文本分类任务
 word-n-gram：词序关系
 char-n-grams：对低频和oov词友好
